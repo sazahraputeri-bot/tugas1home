@@ -1,0 +1,130 @@
+/* style.css - Final Version */
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 20px;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: darkblue;
+}
+
+pre {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+ul {
+    list-style-type: square;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    padding-left: 40px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: none;
+    transition: opacity 0.3s ease;
+}
+
+img:hover {
+    opacity: 0.9;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #f0f0f0;
+    border: 1px solid #999999;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+    border-color: #666666;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: blue;
+    margin: 15px 0;
+}
+
+center {
+    display: block;
+    text-align: center;
+    margin: 15px 0;
+}
+
+center:last-child {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    color: #333333;
+    margin-top: 30px;
+    padding: 10px;
+    border-top: 1px dashed #cccccc;
+}
+
+a[href^="https://mail.google"] {
+    color: blue;
+    font-weight: normal;
+}
+
+a[href^="http"] {
+    color: blue;
+}
+
+div:has(video) {
+    margin: 20px auto;
+    text-align: center;
+}
+
+small, sup {
+    font-size: 0.8em;
+    color: #666666;
+}
+
+big {
+    font-size: 1.1em;
+}
+
+font {
+    font-family: 'Times New Roman', Times, serif;
+}

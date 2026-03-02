@@ -1,0 +1,47 @@
+<html>
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <center><h2>Galeri Foto</h2></center>
+    <center><h4><font color=blue>By: Salsabila Azahra Iqlima Puteri</font></h4></center>
+    <center><p>Di sini berisi foto-foto kegiatan saya.</p></center>
+
+    <center>
+    
+    
+    <img src="bacabuku.jpg" width="480" height="200" Alt="bacabuku" align="center" title="bacabuku"><br>
+    <br>
+    <div>
+            <video id="videoku" video width="400" controls>
+            <source src="video1.mp4" type="video/mp4">
+            <source src="video1.ogg" type="video/ogg">
+            Browser anda tidak  support video pada HTML5.
+            <br>
+        </div>
+        <br>
+        <div style="text-align:center">
+            <button onclick="tekanPause()">Play/Pause</button>
+        </div>
+        
+        
+        <script>
+            var VideoAku = document.getElementById("videoku");
+            
+            function tekanPause() {
+                if (VideoAku.paused)
+                VideoAku.play();    else
+            VideoAku.pause();
+            }
+        </script>
+
+    </center>
+
+    <br><br><br><br>
+    <center><b><a href="LATIHAN 1.HTML">Kembali ke Menu</a></b></center>
+<center>&copy;&reg;Salsabila Azahra Iqlima Puteri</center>
+<script src="script.js"></script>
+</body>
+</html>
